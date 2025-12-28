@@ -1,0 +1,36 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+
+.card{
+	width:299px;
+	transition:0.2s linear;
+	
+
+}
+
+.card:hover{
+	transform:scale(1.05)
+}
+
+
+.card img{
+	width:199px;
+	height:160px;
+	object-fit:contain;
+	
+}
+
+.card-footer button{
+	width:150px;
+	border-radius:5px;
+}
+
+
+.card-body h5{
+	text-transform:capitalize;
+}
+
